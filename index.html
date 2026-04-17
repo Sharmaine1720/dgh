@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flip Tile Matching Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-header">
+      <div>
+        <p class="eyebrow">Memory Match</p>
+        <h1>Flip Tile Matching Game</h1>
+      </div>
+      <button class="restart-button" id="restartButton" type="button">Shuffle Again</button>
+    </header>
+
+    <section class="status-panel" aria-live="polite">
+      <span id="matchCount">0 / 10 matches</span>
+      <span id="previewStatus">Memorize: 10 seconds</span>
+      <span id="moveCount">0 moves</span>
+    </section>
+
+    <section class="teams" aria-label="Team scores">
+      <article class="team active" id="teamOne">
+        <span class="team-name">Team 1</span>
+        <span class="team-score" id="teamOneScore">0</span>
+      </article>
+      <article class="team" id="teamTwo">
+        <span class="team-name">Team 2</span>
+        <span class="team-score" id="teamTwoScore">0</span>
+      </article>
+    </section>
+
+    <section class="board" id="gameBoard" aria-label="Flip tile matching board"></section>
+  </main>
+
+  <audio id="correctSound" preload="auto">
+    <source src="correct.mp3" type="audio/mpeg">
+    <source src="correct.mp3.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="wrongSound" preload="auto">
+    <source src="wrong.mp3" type="audio/mpeg">
+    <source src="wrong.mp3.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
